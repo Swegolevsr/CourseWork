@@ -1,0 +1,18 @@
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\bin\Debug\Shared.dll
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\bin\Debug\Shared.pdb
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\obj\Debug\Shared.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\obj\Debug\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\obj\Debug\Shared.dll
+C:\Users\Admin\source\repos\LABA4_MVP\Shared\obj\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\bin\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\bin\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\obj\Debug\Shared.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\obj\Debug\Shared.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\obj\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Shared\obj\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\bin\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\bin\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\obj\Debug\Shared.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\obj\Debug\Shared.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\obj\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Shared\obj\Debug\Shared.pdb

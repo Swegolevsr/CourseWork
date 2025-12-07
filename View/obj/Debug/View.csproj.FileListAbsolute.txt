@@ -1,0 +1,39 @@
+C:\Users\Admin\source\repos\LABA4_MVP\View\bin\Debug\View.exe.config
+C:\Users\Admin\source\repos\LABA4_MVP\View\bin\Debug\View.exe
+C:\Users\Admin\source\repos\LABA4_MVP\View\bin\Debug\View.pdb
+C:\Users\Admin\source\repos\LABA4_MVP\View\bin\Debug\Shared.dll
+C:\Users\Admin\source\repos\LABA4_MVP\View\bin\Debug\Shared.pdb
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.StudentView.resources
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.Properties.Resources.resources
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.csproj.CopyComplete
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.exe
+C:\Users\Admin\source\repos\LABA4_MVP\View\obj\Debug\View.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\bin\Debug\View.exe.config
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\bin\Debug\View.exe
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\bin\Debug\View.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\bin\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\bin\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.StudentView.resources
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.Properties.Resources.resources
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.csproj.GenerateResource.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.csproj.Up2Date
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.exe
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\View\obj\Debug\View.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\bin\Debug\View.exe.config
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\bin\Debug\View.exe
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\bin\Debug\View.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\bin\Debug\Shared.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\bin\Debug\Shared.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.Properties.Resources.resources
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.csproj.GenerateResource.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.csproj.Up2Date
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.exe
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\View\obj\Debug\View.ReservationView.resources

@@ -1,0 +1,18 @@
+C:\Users\Admin\source\repos\LABA4_MVP\Model\bin\Debug\Model.dll
+C:\Users\Admin\source\repos\LABA4_MVP\Model\bin\Debug\Model.pdb
+C:\Users\Admin\source\repos\LABA4_MVP\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\LABA4_MVP\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\LABA4_MVP\Model\obj\Debug\Model.dll
+C:\Users\Admin\source\repos\LABA4_MVP\Model\obj\Debug\Model.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\bin\Debug\Model.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\bin\Debug\Model.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\obj\Debug\Model.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\LABA4_MVP\LABA4_MVP\Model\obj\Debug\Model.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\bin\Debug\Model.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\bin\Debug\Model.pdb
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\obj\Debug\Model.dll
+C:\Users\serge\Documents\Projects\SFU\Курсовая работа Программирование 3 семестр\RoomReservationCoursework\RoomReservationCoursework\Model\obj\Debug\Model.pdb
