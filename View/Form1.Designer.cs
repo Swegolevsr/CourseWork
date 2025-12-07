@@ -145,7 +145,8 @@ namespace View
             this.Controls.Add(this.listReservation);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "ReservationView";
-            this.Text = "StudentView";
+            this.Text = "Reservation";
+            this.Load += new System.EventHandler(this.ReservationView_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

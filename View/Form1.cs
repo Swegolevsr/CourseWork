@@ -101,5 +101,10 @@ namespace View
         {
 
         }
+
+        private void ReservationView_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
