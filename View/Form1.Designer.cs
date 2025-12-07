@@ -59,9 +59,10 @@ namespace View
             this.label1.Location = new System.Drawing.Point(10, 414);
             this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(65, 13);
+            this.label1.Size = new System.Drawing.Size(36, 13);
             this.label1.TabIndex = 1;
-            this.label1.Text = "ФИО гостя";
+            this.label1.Text = "Гость";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
